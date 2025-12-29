@@ -2,52 +2,52 @@
 
 This Streamlit application scans all USDT perpetual futures markets on the Bybit exchange. It applies a series of technical indicators to each market and generates a bullish or bearish "sentiment score" to identify potential trading signals across the entire exchange.
 
-## Kurulum (Setup)
+## Setup
 
-Projeyi çalıştırmak için aşağıdaki adımları izleyin. Bu komutların bir terminal veya komut istemcisinde çalıştırılması gerekmektedir.
+Follow the steps below to run the project. These commands should be executed in a terminal or command prompt.
 
-### 1. Python Virtual Environment Oluşturma
+### 1. Create a Python Virtual Environment
 
-Proje bağımlılıklarını sisteminizdeki diğer Python projelerinden izole etmek için bir sanal ortam oluşturmak en iyi pratiktir.
+It is best practice to create a virtual environment to isolate project dependencies from other Python projects on your system.
 
 ```bash
-# Proje klasörüne gidin
+# Navigate to the project folder
 cd bybit_scanner
 
-# 'venv' adında bir sanal ortam oluşturun
+# Create a virtual environment named 'venv'
 python3 -m venv venv
 ```
 
-### 2. Sanal Ortamı Aktive Etme
+### 2. Activate the Virtual Environment
 
-Oluşturduğunuz sanal ortamı aktive etmeniz gerekir.
+You need to activate the created virtual environment.
 
-**Linux/macOS için:**
+**For Linux/macOS:**
 ```bash
 source venv/bin/activate
 ```
 
-**Windows için:**
+**For Windows:**
 ```bash
 .\venv\Scripts\activate
 ```
 
-### 3. Gerekli Kütüphaneleri Yükleme
+### 3. Install Required Libraries
 
-Projenin ihtiyaç duyduğu tüm kütüphaneleri `requirements.txt` dosyasını kullanarak yükleyin.
+Install all the libraries required by the project using the `requirements.txt` file.
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Uygulamayı Çalıştırma
+## Running the Application
 
-Gerekli tüm kütüphaneler yüklendikten sonra, aşağıdaki komutla Streamlit uygulamasını başlatabilirsiniz:
+Once all required libraries are installed, you can start the Streamlit application with the following command:
 
 ```bash
 streamlit run main.py
 ```
 
-Bu komutu çalıştırdıktan sonra, web tarayıcınızda otomatik olarak yeni bir sekme açılacak ve uygulama arayüzü yüklenecektir. Tarayıcıda `http://localhost:8501` adresine giderek de uygulamaya erişebilirsiniz.
+After running this command, a new tab will automatically open in your web browser loading the application interface. You can also access the application by navigating to `http://localhost:8501` in your browser.
 
 ```
